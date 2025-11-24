@@ -28,6 +28,8 @@ const connectDB = async () => {
     await createTables()
     await insertInitialData()
 
+   
+
     return pool
   } catch (error) {
     console.error(" Error conectando a la base de datos:", error)
@@ -39,11 +41,6 @@ const createTables = async () => {
   try {
     const request = pool.request()
 
-  
- 
-
-   
- 
     await request.query(`
     /* =========================================
       USUARIOS
@@ -139,6 +136,8 @@ const createTables = async () => {
     throw error
   }
 }
+
+
 
 const insertInitialData = async () => {
   try {
