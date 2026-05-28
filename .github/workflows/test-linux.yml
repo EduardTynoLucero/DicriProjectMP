@@ -1,0 +1,16 @@
+name: Probar Linux Runner
+
+on:
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Probar comandos Linux
+        run: |
+          echo "Hola desde GitHub Actions en Linux"
+          pwd
+          ls -la
+          uname -a
